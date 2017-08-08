@@ -39,7 +39,7 @@ https://github.com/yohman/bishamon
 1. Open js/Bishamon.GridLayer.js
 1. Add the appropriate rows to the _layers object.  Ex:
 
-```
+```js
           '3200': {
                 'timeIds' : {
                     '2011_Q4' : 3431586, 
@@ -72,7 +72,7 @@ https://github.com/yohman/bishamon
 ```
 
 Add the appropriate fusion table ID’s.  (Output0 = 50, Output6 = 3200)
-```
+```js
 // updated again 2014 08 08
 2014083200   : "10zaY6cALxD3ZAYMvAw-Yv6GXRiz1EPyWQXSXiSbV", 
 2014081600   : "10zaY6cALxD3ZAYMvAw-Yv6GXRiz1EPyWQXSXiSbV",
@@ -84,7 +84,7 @@ Add the appropriate fusion table ID’s.  (Output0 = 50, Output6 = 3200)
 ```
 
 Change the default date. Open Bishamon.js, change line 152:
-```
+```js
 //default date for map1
 var map1date = "2016";
 var map2date = "2012_Q1";
