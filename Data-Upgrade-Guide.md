@@ -33,7 +33,9 @@ https://github.com/yohman/bishamon
 1. Open GitHub Desktop
 1. Clone it locally
 1. Open index.html, in about line 140 and 170, add additional dropdown options for new date.  Ex:
+```html
 <li id="dropdown-2014_08"><a href="#" id="right_radio-2014_08" >2014年 8月</a></li>
+```
 1. Open js/Bishamon.GridLayer.js
 1. Add the appropriate rows to the _layers object.  Ex:
 
